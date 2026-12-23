@@ -2,6 +2,14 @@
 
 An offline PHP 8.2+ heuristic for routing short messages written in Bengali script, romanized Bangla or English. It uses a small built-in vocabulary. No model, API key, database or runtime dependency is needed.
 
+## Registry installation
+
+After publication, run the following in your application directory.
+
+```sh
+composer require mfmukut/banglish-detector
+```
+
 ## Install and run
 
 In this folder, use Composer 2 to generate the autoloader and run the included programs.
@@ -18,7 +26,7 @@ To install into a neighboring PHP project, run these commands from that project'
 
 ```sh
 composer config repositories.banglish path ../banglish-detector
-composer require "open-tools/banglish-detector:*@dev"
+composer require "mfmukut/banglish-detector:*@dev"
 ```
 
 ## Example

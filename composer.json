@@ -1,5 +1,5 @@
 {
-  "name": "open-tools/banglish-detector",
+  "name": "mfmukut/banglish-detector",
   "description": "Offline rule-based detection of Bengali script, romanized Bangla and English-like text.",
   "type": "library",
   "license": "MIT",
@@ -14,5 +14,10 @@
   "scripts": {
     "test": "@php tests/run.php",
     "demo": "@php examples/demo.php"
+  },
+  "homepage": "https://github.com/mfmukut/banglish-detector",
+  "support": {
+    "source": "https://github.com/mfmukut/banglish-detector",
+    "issues": "https://github.com/mfmukut/banglish-detector/issues"
   }
 }
